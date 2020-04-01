@@ -15,7 +15,7 @@ Extending the re-usability of these masks is absolutely critical given the const
 
 Enter the face shield.
 
-A face shield acts as a barrier that prevents splatter from getting on the doctor or nurses face --or the mask that is on their face. This means that the shield ends up being a hack that allows the N95 masks that doctors do have to be reused over and over.
+A face shield acts as a barrier that prevents splatter from getting on the doctor or nurses face --or the mask that is on their face. This means that the shield ends up being a hack that allows the N95 masks that doctors do have to be reused.
 
 ## When are the shields used?
 
