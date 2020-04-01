@@ -28,7 +28,7 @@ Settings:
 - No Supports
 
 Configuration: 
-![](https://www.dropbox.com/s/konlbv18c2ktyhm/83ddea76.png?dl=0)
+https://www.dropbox.com/s/konlbv18c2ktyhm/83ddea76.png
 
 
 
